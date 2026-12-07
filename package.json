@@ -2,7 +2,7 @@
   "name": "leuven-for-vscode",
   "displayName": "Leuven",
   "description": "Fabrice Niessen's Emacs themes leuven and leuven-dark, ported to VS Code",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "simonesantoni",
   "license": "GPL-3.0-or-later",
   "repository": {
@@ -34,5 +34,6 @@
         "path": "./themes/leuven-dark-color-theme.json"
       }
     ]
-  }
+  },
+  "icon": "icon.png"
 }
